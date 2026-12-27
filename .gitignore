@@ -1,0 +1,29 @@
+# ---- خروجی‌های build ----
+CctvStudio/bin/
+CctvStudio/obj/
+CctvStudio/publish/
+.vs/
+*.user
+*.suo
+*.pdb
+__pycache__/
+*.pyc
+
+# ---- پوشه‌های کاری/داخلی (در مخزن نیستند) ----
+_work/
+_references/
+dist/
+
+# ---- اسکن‌های خام پلان کاربر (خارج از مخزن عمومی) ----
+/SALON ASLI.3 Model (1) (1) (1).pdf
+/vip(3) Model (1).pdf
+/پلان جانمایی دوربین و رک.pdf
+/پلان_جانمایی_دوربین_و_رک_پوشش_۱۰۰_درصد_سالن_ها.pdf
+/e59560aa-8762-46d3-8bf7-6f21e7d199c1.png
+/fd42a2e3-e75a-4d4c-b535-8f3dbd5d68c8.png
+
+# ---- موقت ----
+*.log
+*.tmp
+Thumbs.db
+desktop.ini

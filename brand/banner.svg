@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 420" width="1600" height="420">
+  <!-- CctvStudio README banner -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071A33"/>
+      <stop offset="0.55" stop-color="#0B2545"/>
+      <stop offset="1" stop-color="#0F4478"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.12" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#22B8CF" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#22B8CF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.95" cy="0.95" r="0.55">
+      <stop offset="0" stop-color="#1565C0" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#1565C0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F4C81"/>
+      <stop offset="0.55" stop-color="#1273C4"/>
+      <stop offset="1" stop-color="#22B8CF"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#B5F3FB"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="gloss" cx="0.22" cy="0.12" r="0.85">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip"><rect x="1" y="1" width="62" height="62" rx="15"/></clipPath>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#FFFFFF" opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="420" fill="url(#bg)"/>
+  <rect width="1600" height="420" fill="url(#dots)"/>
+  <rect width="1600" height="420" fill="url(#glow1)"/>
+  <rect width="1600" height="420" fill="url(#glow2)"/>
+  <g fill="none" stroke="#FFFFFF">
+    <circle cx="1500" cy="40" r="150" stroke-width="1.5" opacity="0.07"/>
+    <circle cx="1500" cy="40" r="230" stroke-width="1.5" opacity="0.055"/>
+    <circle cx="1500" cy="40" r="320" stroke-width="1.5" opacity="0.04"/>
+  </g>
+  <!-- mark -->
+  <g transform="translate(88,102) scale(3.375)">
+    <rect x="1" y="1" width="62" height="62" rx="15" fill="url(#tile)"/>
+    <g clip-path="url(#clip)">
+      <path d="M25 32 L63 13.5 L63 50.5 Z" fill="url(#beam)" opacity="0.95"/>
+      <path d="M25 32 L63 23.5 L63 40.5 Z" fill="#FFFFFF" opacity="0.22"/>
+      <path d="M34.54 19.79 A15.5 15.5 0 1 0 34.54 44.21" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round"/>
+      <circle cx="25" cy="32" r="6.2" fill="#FFFFFF"/>
+      <circle cx="25" cy="32" r="2.9" fill="#0B2545"/>
+    </g>
+    <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="url(#gloss)"/>
+  </g>
+  <!-- wordmark -->
+  <text x="330" y="226" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-2"><tspan fill="#FFFFFF">Cctv</tspan><tspan fill="#67E8F9">Studio</tspan></text>
+  <text x="336" y="282" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="6.4" fill="#8FD8EA">CCTV &amp; NETWORK DESIGN STUDIO</text>
+  <text x="336" y="332" font-family="Tahoma, 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="700" fill="#D5E3F3" direction="rtl" text-anchor="end">استودیو طراحی شبکه و دوربین مداربسته</text>
+  <line x1="336" y1="356" x2="1500" y2="356" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="336" y="388" font-family="Tahoma, 'Segoe UI', Arial, sans-serif" font-size="17" fill="#9DB6D2" direction="rtl" text-anchor="end">جانمایی دوربین · پوشش واقعی با دیوار و مانع · IEC 62676-4:2025 · رک، PoE و کابل · خروجی PDF/A3</text>
+  <!-- chips -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#E6F7FB">
+    <rect x="1240" y="84" width="270" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.07" stroke="#67E8F9" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="1375" y="114" text-anchor="middle">IEC 62676-4:2025</text>
+    <rect x="1240" y="142" width="270" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.07" stroke="#67E8F9" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="1375" y="172" text-anchor="middle">WinForms · .NET 9</text>
+    <rect x="1240" y="200" width="270" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.07" stroke="#67E8F9" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="1375" y="230" text-anchor="middle">Web · HTML / JS</text>
+  </g>
+  <rect y="416" width="1600" height="4" fill="#22B8CF" opacity="0.85"/>
+</svg>

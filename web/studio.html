@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>استودیوی ساده — CctvStudio</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="alternate icon" href="assets/logo-mark.svg">
+<link rel="stylesheet" href="css/studio.css">
+</head>
+<body>
+<header id="sTop">
+  <div class="s-brand"><img class="s-logo" src="assets/logo-light.svg" alt="CctvStudio" title="CctvStudio — استودیو طراحی شبکه و دوربین مداربسته"><span class="s-tag">استودیوی ساده — رک و دوربین</span></div>
+  <div class="s-mode" id="sModes">
+    <button class="s-btn" data-mode="rack" id="bAddRack" title="روی پلان کلیک کنید تا رک ساخته شود">۱) ＋ افزودن رک</button>
+    <button class="s-btn primary" data-mode="camera" id="bAddCam" title="روی پلان کلیک کنید تا دوربین ساخته شود">۲) ＋ افزودن دوربین</button>
+    <button class="s-btn" data-mode="select" id="bSelect" title="انتخاب، جابه‌جایی و چرخش">۳) ● انتخاب / جابه‌جایی</button>
+  </div>
+  <div class="s-file">
+    <button class="s-btn" id="bSample" title="باز کردن پروژهٔ نمونه">★ نمونه</button>
+    <button class="s-btn" id="bOpenProj" title="باز کردن پروژهٔ ذخیره‌شده (cctv.json)">📂 باز کردن</button>
+    <button class="s-btn" id="bOpenPlan" title="بارگذاری تصویر پلان جدید (JPG/PNG)">🖼 پلان جدید</button>
+    <button class="s-btn" id="bSave" title="ذخیرهٔ پروژه">💾 ذخیره</button>
+    <a class="s-link" href="index.html" title="رفتن به نسخهٔ کامل با همهٔ ابزارها">حالت کامل ↗</a>
+  </div>
+</header>
+
+<main id="sMain">
+  <section id="sStage">
+    <canvas id="sCanvas" tabindex="0"></canvas>
+    <div id="sHint" class="s-hint"></div>
+    <div id="sZoom">
+      <button data-z="in" title="بزرگ‌نمایی">＋</button>
+      <button data-z="out" title="کوچک‌نمایی">−</button>
+      <button data-z="fit" title="تناسب با پنجره">⤢</button>
+    </div>
+    <div id="sEmpty" class="s-empty hidden">
+      <div class="t">پلانی باز نشده است</div>
+      <div class="s">«★ نمونه» را بزنید، یا پروژه/تصویر پلان خود را باز کنید.</div>
+    </div>
+    <div id="sBusy" class="s-busy hidden">در حال محاسبه…</div>
+  </section>
+
+  <aside id="sSide">
+    <!-- مدل دوربین جدید -->
+    <div class="s-card" id="cardNew">
+      <div class="s-title">دوربین جدید — مدل و لنز</div>
+      <select id="selNewModel" class="s-ctl"></select>
+      <div id="newZoomRow" class="s-zoom hidden">
+        <label>فاصلهٔ کانونی: <b id="newFocalLbl"></b></label>
+        <input type="range" id="newFocal" min="2.7" max="13.5" step="0.1" value="2.7">
+      </div>
+      <div id="newSpec" class="s-spec"></div>
+    </div>
+
+    <!-- کارت انتخاب‌شده -->
+    <div class="s-card hidden" id="cardSel"></div>
+
+    <!-- فهرست رک‌ها و دوربین‌ها -->
+    <div class="s-card" id="cardLists">
+      <div class="s-title">رک‌ها <span class="s-count" id="cntRacks"></span></div>
+      <div id="listRacks" class="s-list"></div>
+      <div class="s-title" style="margin-top:8px">دوربین‌ها <span class="s-count" id="cntCams"></span></div>
+      <div id="listCams" class="s-list"></div>
+      <div id="listSum" class="s-sum"></div>
+    </div>
+  </aside>
+</main>
+
+<input type="file" id="fileProj" accept=".json,.cctv.json,application/json" hidden>
+<input type="file" id="filePlanImg" accept="image/*" hidden>
+<div id="sToast" class="s-toast hidden"></div>
+
+<script src="sample/sample.js"></script>
+<script src="js/core.js"></script>
+<script src="js/render.js"></script>
+<script src="js/studio.js"></script>
+</body>
+</html>

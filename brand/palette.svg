@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 210" width="1040" height="210">
+  <title>CctvStudio — Corporate Colour Palette</title>
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0B2545" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="1040" height="210" rx="18" fill="#F7FAFD"/>
+  <rect x="0.75" y="0.75" width="1038.5" height="208.5" rx="17.25" fill="none" stroke="#D7E2EE" stroke-width="1.5"/>
+  <text x="28" y="42" font-family="Segoe UI, Tahoma, sans-serif" font-size="21" font-weight="700" fill="#0B2545">CctvStudio</text>
+  <text x="1012" y="42" text-anchor="end" font-family="Tahoma, Segoe UI, sans-serif" font-size="14" fill="#5B6C86">پالت رنگ شرکتی — Corporate Palette</text>
+  <g font-family="Consolas, 'Segoe UI', monospace">
+    <!-- 7 swatches -->
+    <g transform="translate(28,62)">
+      <g filter="url(#sh)"><rect width="128" height="84" rx="12" fill="#0B2545"/></g>
+      <text x="6" y="106" font-size="14" font-weight="700" fill="#0B2545">#0B2545</text>
+      <text x="6" y="126" font-size="11.5" fill="#5B6C86">Navy</text>
+    </g>
+    <g transform="translate(170,62)">
+      <g filter="url(#sh)"><rect width="128" height="84" rx="12" fill="#123A6B"/></g>
+      <text x="6" y="106" font-size="14" font-weight="700" fill="#0B2545">#123A6B</text>
+      <text x="6" y="126" font-size="11.5" fill="#5B6C86">Navy Hi</text>
+    </g>
+    <g transform="translate(312,62)">
+      <g filter="url(#sh)"><rect width="128" height="84" rx="12" fill="#1565C0"/></g>
+      <text x="6" y="106" font-size="14" font-weight="700" fill="#0B2545">#1565C0</text>
+      <text x="6" y="126" font-size="11.5" fill="#5B6C86">Blue</text>
+    </g>
+    <g transform="translate(454,62)">
+      <g filter="url(#sh)"><rect width="128" height="84" rx="12" fill="#22B8CF"/></g>
+      <text x="6" y="106" font-size="14" font-weight="700" fill="#0B2545">#22B8CF</text>
+      <text x="6" y="126" font-size="11.5" fill="#5B6C86">Cyan</text>
+    </g>
+    <g transform="translate(596,62)">
+      <g filter="url(#sh)"><rect width="128" height="84" rx="12" fill="#67E8F9"/></g>
+      <text x="6" y="106" font-size="14" font-weight="700" fill="#0B2545">#67E8F9</text>
+      <text x="6" y="126" font-size="11.5" fill="#5B6C86">Cyan Light</text>
+    </g>
+    <g transform="translate(738,62)">
+      <g filter="url(#sh)"><rect width="128" height="84" rx="12" fill="#E3EEFB"/></g>
+      <text x="6" y="106" font-size="14" font-weight="700" fill="#0B2545">#E3EEFB</text>
+      <text x="6" y="126" font-size="11.5" fill="#5B6C86">Accent Soft</text>
+    </g>
+    <g transform="translate(880,62)">
+      <g filter="url(#sh)"><rect width="128" height="84" rx="12" fill="#EEF3F9"/></g>
+      <text x="6" y="106" font-size="14" font-weight="700" fill="#0B2545">#EEF3F9</text>
+      <text x="6" y="126" font-size="11.5" fill="#5B6C86">Mist</text>
+    </g>
+  </g>
+</svg>

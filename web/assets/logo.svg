@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 72" width="380" height="72">
+  <!-- CctvStudio horizontal logo — light backgrounds -->
+  <defs>
+    <linearGradient id="hl-tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2545"/>
+      <stop offset="0.5" stop-color="#0F4C81"/>
+      <stop offset="1" stop-color="#1273C4"/>
+    </linearGradient>
+    <linearGradient id="hl-beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8BEDFA"/>
+      <stop offset="0.45" stop-color="#22B8CF"/>
+      <stop offset="1" stop-color="#19C3DD" stop-opacity="0.5"/>
+    </linearGradient>
+    <radialGradient id="hl-gloss" cx="0.22" cy="0.12" r="0.85">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="hl-clip"><rect x="1" y="1" width="62" height="62" rx="15"/></clipPath>
+  </defs>
+  <g transform="translate(0,4)">
+    <rect x="1" y="1" width="62" height="62" rx="15" fill="url(#hl-tile)"/>
+    <g clip-path="url(#hl-clip)">
+      <path d="M25 32 L63 13.5 L63 50.5 Z" fill="url(#hl-beam)" opacity="0.95"/>
+      <path d="M25 32 L63 23.5 L63 40.5 Z" fill="#FFFFFF" opacity="0.20"/>
+      <path d="M34.54 19.79 A15.5 15.5 0 1 0 34.54 44.21" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round"/>
+      <circle cx="25" cy="32" r="6.2" fill="#FFFFFF"/>
+      <circle cx="25" cy="32" r="2.9" fill="#0F4C81"/>
+    </g>
+    <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="url(#hl-gloss)"/>
+  </g>
+  <text x="78" y="40" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6"><tspan fill="#0B2545">Cctv</tspan><tspan fill="#1565C0">Studio</tspan></text>
+  <text x="80" y="58" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.4" font-weight="600" letter-spacing="2.1" fill="#5B6C86">CCTV &amp; NETWORK DESIGN STUDIO</text>
+</svg>

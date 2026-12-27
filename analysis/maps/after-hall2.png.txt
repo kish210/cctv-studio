@@ -1,0 +1,27 @@
+project: کافی‌شاپ / رستوران – سالن اصلی | cams=18 walls=198 step=0.1 m (14.2 px) mpp=0.00706
+zone لانژ VIP [characterise/250px]: cone=100.0% meets=100.0% worst=361.8px samples=1320 area=13.0m2 blind=0 weak=0
+zone سالن ۱ [perceive/125px]: cone=100.0% meets=100.0% worst=137.0px samples=4096 area=41.4m2 blind=0 weak=0
+zone بار کافی‌شاپ [characterise/250px]: cone=100.0% meets=100.0% worst=437.7px samples=400 area=3.8m2 blind=0 weak=0
+zone صندوق بار (POS) [validate/500px]: cone=100.0% meets=100.0% worst=1118.7px samples=88 area=0.9m2 blind=0 weak=0
+zone سالن ۲ [perceive/125px]: cone=100.0% meets=100.0% worst=199.5px samples=3850 area=38.6m2 blind=0 weak=0
+zone سالن وسط [perceive/125px]: cone=100.0% meets=100.0% worst=156.1px samples=6663 area=66.7m2 blind=0 weak=0
+TOTAL: cone=100.00% meets=100.00% samples=16417
+per-camera (covered samples / best-contribution):
+  H-01  (1846,406) ang=45 fov=93.3 range=14.5 hres=3840 rack=rack1: cover=1320 best=1320
+  H-02  (2482,424) ang=52 fov=108.8 range=11 hres=3840 rack=rack1: cover=4134 best=2261
+  H-03  (3172,1316) ang=224 fov=95.7 range=9.3 hres=2560 rack=rack1: cover=3714 best=1466
+  H-04  (3296,420) ang=56 fov=108.8 range=11 hres=3840 rack=rack1: cover=493 best=39
+  H-05  (2482,1372) ang=52 fov=95.7 range=9.3 hres=2560 rack=rack1: cover=5240 best=1932
+  H-06  (2900,2600) ang=300 fov=95.7 range=9.3 hres=2560 rack=rack1: cover=4822 best=1473
+  H-07  (3422,420) ang=115 fov=93.3 range=14.5 hres=3840 rack=rack1: cover=481 best=449
+  H-08  (3200,1310) ang=325 fov=108.8 range=11 hres=3840 rack=rack1: cover=478 best=334
+  H-09  (2228,1586) ang=316 fov=108.8 range=11 hres=3840 rack=rack1: cover=1559 best=480
+  D-01  (3618,1316) ang=12 fov=100 range=12.9 hres=3840 rack=rack2: cover=2412 best=880
+  D-02  (4188,1048) ang=70 fov=100 range=12.9 hres=3840 rack=rack2: cover=1503 best=513
+  D-03  (4430,1540) ang=224 fov=100 range=12.9 hres=3840 rack=rack2: cover=2645 best=642
+  D-04  (3985,1590) ang=240 fov=80 range=12.8 hres=2688 rack=rack2: cover=2183 best=481
+  D-05  (3150,1800) ang=120 fov=100 range=12.9 hres=3840 rack=rack2: cover=2805 best=1660
+  D-06  (3300,2450) ang=200 fov=100 range=12.9 hres=3840 rack=rack2: cover=4084 best=1118
+  D-07  (4430,1265) ang=215 fov=100 range=12.9 hres=3840 rack=rack2: cover=1360 best=290
+  D-08  (3594,1716) ang=85 fov=100 range=12.9 hres=3840 rack=rack2: cover=500 best=500
+  D-09  (3390,1430) ang=66 fov=100 range=12.9 hres=3840 rack=rack2: cover=1119 best=579

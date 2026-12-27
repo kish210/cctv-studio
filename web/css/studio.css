@@ -1,0 +1,89 @@
+/* استودیوی سادهٔ وب — پالت شرکتی CctvStudio (سرمه‌ای / آبی / فیروزه‌ای) */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; font-family: Tahoma, "Segoe UI", Arial, sans-serif; font-size: 13px; color: #0b1b33; background: #eef3f9; }
+button, input, select { font-family: inherit; font-size: inherit; }
+body { display: flex; flex-direction: column; height: 100vh; overflow: hidden; }
+
+/* ---------- نوار بالا (سرمه‌ای برند) ---------- */
+#sTop { display: flex; align-items: center; gap: 10px; background: linear-gradient(90deg, #0b2545 0%, #123a6b 55%, #14508f 100%); border-bottom: 1px solid #0b2545; box-shadow: inset 0 -2px 0 rgba(34,184,207,.55), 0 2px 6px rgba(11,37,69,.18); padding: 7px 12px; flex-wrap: wrap; color: #fff; }
+.s-brand { display: flex; align-items: center; gap: 8px; font-weight: bold; font-size: 14px; white-space: nowrap; color: #fff; }
+.s-logo { height: 30px; width: auto; display: block; }
+.s-tag { color: #eaf3fc; padding-inline-start: 8px; border-inline-start: 1px solid rgba(255,255,255,.25); }
+.s-mode { display: flex; gap: 6px; flex: 1; flex-wrap: wrap; }
+.s-file { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
+.s-btn { border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.08); color: #e6eef8; border-radius: 9px; padding: 7px 12px; cursor: pointer; white-space: nowrap; font-weight: bold; transition: background .12s, color .12s; }
+.s-btn:hover { background: rgba(255,255,255,.18); color: #fff; }
+.s-btn.primary { background: linear-gradient(180deg, #67e8f9, #22b8cf); border-color: #22b8cf; color: #08243f; }
+.s-btn.primary:hover { background: linear-gradient(180deg, #8bedfa, #2cc5dc); }
+.s-btn.active { background: rgba(103,232,249,.16); border-color: #22b8cf; color: #a5f3fc; box-shadow: inset 0 -2px 0 #22b8cf; }
+.s-link { color: #a5f3fc; text-decoration: none; padding: 5px 9px; white-space: nowrap; border: 1px solid rgba(103,232,249,.45); background: rgba(103,232,249,.12); border-radius: 9px; font-weight: bold; }
+.s-link:hover { background: rgba(103,232,249,.24); color: #fff; }
+
+#sMain { flex: 1; display: flex; min-height: 0; gap: 8px; padding: 8px; }
+#sStage { flex: 1; position: relative; min-width: 0; background: #ced9e6; border: 1px solid #d7e2ee; border-radius: 12px; overflow: hidden; box-shadow: inset 0 1px 3px rgba(11,37,69,.10); }
+#sCanvas { width: 100%; height: 100%; display: block; outline: none; touch-action: none; }
+.s-hint { position: absolute; bottom: 12px; right: 10px; left: 56px; max-width: none; z-index: 5; background: rgba(11,37,69,.88); color: #fff; padding: 5px 12px; border-radius: 9px; font-size: 12.5px; line-height: 1.9; pointer-events: none; box-shadow: 0 3px 10px rgba(6,20,40,.25); }
+#sZoom { position: absolute; left: 10px; bottom: 10px; display: flex; flex-direction: column; gap: 4px; }
+#sZoom button { width: 34px; height: 34px; border-radius: 9px; border: 1px solid #becee0; background: rgba(255,255,255,.95); cursor: pointer; font-size: 17px; font-weight: bold; color: #0b2545; box-shadow: 0 1px 3px rgba(11,37,69,.16); }
+#sZoom button:hover { background: #e3eefb; color: #1565c0; border-color: #9cc3ee; }
+.s-empty { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #0b2545; gap: 6px; pointer-events: none; }
+.s-empty .t { font-size: 20px; font-weight: bold; color: #0b2545; }
+.s-empty .s { color: #5b6c86; }
+.s-busy { position: absolute; left: 10px; top: 10px; background: rgba(11,37,69,.84); color: #fff; padding: 4px 10px; border-radius: 7px; font-size: 12px; }
+.hidden { display: none !important; }
+
+/* ---------- ستون کارت‌ها ---------- */
+#sSide { width: 380px; flex: none; display: flex; flex-direction: column; gap: 8px; overflow: auto; min-height: 0; }
+.s-card { background: #fff; border: 1px solid #d7e2ee; border-radius: 12px; padding: 10px 12px; box-shadow: 0 1px 2px rgba(11,37,69,.06); }
+.s-title { font-weight: bold; color: #1565c0; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; }
+.s-count { color: #5b6c86; font-weight: normal; font-size: 12px; }
+.s-ctl { width: 100%; padding: 6px 8px; border: 1px solid #becee0; border-radius: 8px; background: #fff; color: #0b1b33; }
+.s-ctl:focus { outline: 2px solid rgba(34,184,207,.45); border-color: #1565c0; }
+.s-zoom { margin-top: 8px; }
+.s-zoom label { display: block; color: #3d4f6b; margin-bottom: 3px; }
+.s-zoom input[type=range] { width: 100%; accent-color: #1565c0; }
+.s-spec { margin-top: 8px; font-size: 12.5px; line-height: 2; color: #3d4f6b; }
+.s-spec b { color: #0b2545; }
+.s-ok { color: #15803d; font-weight: bold; }
+.s-warn { color: #b45309; font-weight: bold; }
+.s-bad { color: #b91c1c; font-weight: bold; }
+
+.s-kv { display: grid; grid-template-columns: 92px 1fr; gap: 2px 6px; font-size: 12.5px; line-height: 1.95; }
+.s-kv > div:nth-child(odd) { color: #5b6c86; }
+.s-kv > div:nth-child(even) { color: #0b1b33; }
+.s-big { font-size: 15px; font-weight: bold; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; color: #0b2545; }
+.s-dot { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+.s-sub { margin: 10px 0 4px; color: #1565c0; font-weight: bold; font-size: 12.5px; border-bottom: 1px dashed #d7e2ee; padding-bottom: 3px; }
+.s-btns { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.s-btns .s-btn { padding: 4px 9px; font-size: 12px; font-weight: normal; border-color: #becee0; background: #fff; color: #0b1b33; }
+.s-btns .s-btn:hover { background: #e3eefb; color: #1565c0; }
+.s-btns .s-btn.active { background: #e3eefb; border-color: #1565c0; color: #1565c0; box-shadow: none; }
+.s-btn.danger { background: #b91c1c; border-color: #b91c1c; color: #fff; }
+.s-btn.danger:hover { background: #991b1b; color: #fff; }
+.s-btns .s-btn.danger { background: #b91c1c; border-color: #b91c1c; color: #fff; }
+.s-btns .s-btn.danger:hover { background: #991b1b; }
+.s-sl { display: grid; grid-template-columns: 60px 1fr 44px; gap: 6px; align-items: center; margin: 4px 0; }
+.s-sl label { color: #3d4f6b; font-size: 12.5px; }
+.s-sl output { text-align: left; font-weight: bold; direction: ltr; color: #0b2545; }
+.s-sl input[type=range] { width: 100%; accent-color: #1565c0; }
+.s-bar { height: 6px; background: #e3eaf2; border-radius: 3px; overflow: hidden; margin-top: 2px; }
+.s-bar > i { display: block; height: 100%; background: linear-gradient(90deg, #1565c0, #22b8cf); }
+.s-bar.ok > i { background: #16a34a; }
+.s-zone { margin: 6px 0; font-size: 12.5px; }
+.s-zone .l1 { display: flex; justify-content: space-between; gap: 6px; }
+.s-zone .nm { font-weight: bold; }
+.s-zone .lvl { color: #5b6c86; font-size: 12px; }
+
+.s-list { max-height: 190px; overflow: auto; border: 1px solid #d7e2ee; border-radius: 9px; background: #f7fafd; }
+.s-list:empty::after { content: "— هنوز چیزی اضافه نشده —"; display: block; padding: 8px; color: #8ea2bd; font-size: 12px; }
+.s-item { display: flex; gap: 6px; align-items: center; padding: 5px 8px; cursor: pointer; border-bottom: 1px solid #e6edf5; font-size: 12.5px; white-space: nowrap; }
+.s-item:last-child { border-bottom: none; }
+.s-item:hover { background: #f1f6fb; }
+.s-item.sel { background: #e3eefb; }
+.s-item .cd { font-weight: bold; min-width: 44px; color: #0b2545; }
+.s-item .nm { flex: 1; overflow: hidden; text-overflow: ellipsis; color: #3d4f6b; }
+.s-item .mt { color: #5b6c86; }
+.s-sum { margin-top: 8px; font-size: 12.5px; color: #3d4f6b; line-height: 2; border-top: 1px dashed #d7e2ee; padding-top: 6px; }
+
+.s-toast { position: fixed; bottom: 62px; right: 50%; transform: translateX(50%); background: rgba(11,37,69,.94); color: #fff; padding: 8px 16px; border-radius: 10px; font-size: 13px; max-width: 80vw; z-index: 50; line-height: 1.9; box-shadow: 0 6px 18px rgba(6,20,40,.3); }
+#sTop .s-btn, #sTop .s-link { white-space: nowrap; }

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CctvStudio — استودیو طراحی شبکه و دوربین مداربسته | نسخهٔ وب</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="alternate icon" href="assets/logo-mark.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <img class="brand-logo" src="assets/logo-light.svg" alt="CctvStudio" title="CctvStudio — استودیو طراحی شبکه و دوربین مداربسته">
+      <span id="projTitle">استودیو طراحی شبکه و دوربین مداربسته</span>
+      <a class="simple-link" href="studio.html" title="استودیوی ساده: فقط رک، دوربین، کابل و پوشش دوربین انتخاب‌شده">✨ استودیوی ساده</a>
+    </div>
+    <div class="toolbar" id="toolbar"></div>
+  </header>
+
+  <main id="main">
+    <aside id="rightPanel" class="panel">
+      <div class="tabs" id="rightTabs">
+        <button class="tab active" data-tab="inspector">بازرس</button>
+        <button class="tab" data-tab="summary">خلاصه و پوشش</button>
+      </div>
+      <div class="tab-body" id="inspectorTab"></div>
+      <div class="tab-body hidden" id="summaryTab">
+        <h3 id="covHeader" class="cov-header">پوشش نواحی هدف</h3>
+        <div id="zoneTable"></div>
+        <h3 class="sec-title">خلاصهٔ شبکه، رک‌ها و هشدارها</h3>
+        <div id="summaryBox" class="summary-box"></div>
+      </div>
+    </aside>
+
+    <section id="canvasWrap">
+      <canvas id="planCanvas" tabindex="0"></canvas>
+      <div id="emptyState" class="empty-state hidden">
+        <div class="empty-title">پلانی بارگذاری نشده است</div>
+        <div class="empty-sub">با «بارگذاری پلان» یک تصویر یا PDF باز کنید، یا «پروژهٔ نمونه» را بزنید.<br>سپس با «افزودن دوربین» روی پلان کلیک کنید تا دوربین اضافه شود.</div>
+      </div>
+      <div id="zoomBox">
+        <button data-zoom="in" title="بزرگ‌نمایی">＋</button>
+        <button data-zoom="out" title="کوچک‌نمایی">−</button>
+        <button data-zoom="fit" title="تناسب با پنجره">⤢</button>
+      </div>
+      <div id="busyBadge" class="busy hidden">در حال محاسبهٔ پوشش…</div>
+    </section>
+
+    <aside id="leftPanel" class="panel">
+      <div class="tabs" id="leftTabs">
+        <button class="tab active" data-tab="cams">دوربین‌ها</button>
+        <button class="tab" data-tab="racks">رک‌ها</button>
+      </div>
+      <div class="tab-body" id="camsTab"><div id="camList" class="list"></div></div>
+      <div class="tab-body hidden" id="racksTab"><div id="rackList" class="list"></div></div>
+    </aside>
+  </main>
+
+  <footer id="statusbar">
+    <span id="stHint" class="st-hint"></span>
+    <span id="stCount"></span>
+    <span id="stCoverage"></span>
+    <span id="stCursor"></span>
+    <span id="stZoom"></span>
+  </footer>
+</div>
+
+<!-- دیالوگ‌ها -->
+<div id="modalBackdrop" class="modal-backdrop hidden">
+  <div id="modal" class="modal">
+    <div class="modal-head"><span id="modalTitle"></span><button id="modalClose" class="icon-btn">✕</button></div>
+    <div id="modalBody" class="modal-body"></div>
+    <div id="modalFoot" class="modal-foot"></div>
+  </div>
+</div>
+<input type="file" id="filePlan" accept=".pdf,.png,.jpg,.jpeg,.bmp,.gif,.tif,.tiff,.webp,image/*,application/pdf" hidden>
+<input type="file" id="fileProject" accept=".json,.cctv.json,application/json" hidden>
+<div id="toast" class="toast hidden"></div>
+
+<script src="vendor/pdf.min.js"></script>
+<script src="vendor/pdf.worker.min.js"></script>
+<script src="sample/sample.js"></script>
+<script src="js/core.js"></script>
+<script src="js/render.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+project: کافی‌شاپ / رستوران – سالن اصلی | cams=15 walls=198 step=0.1 m (14.2 px) mpp=0.00706
+zone لانژ VIP [characterise/250px]: cone=100.0% meets=100.0% worst=361.8px samples=1320 area=13.0m2 blind=0 weak=0
+zone سالن ۱ [perceive/125px]: cone=98.5% meets=98.5% worst=137.0px samples=4096 area=41.4m2 blind=62 weak=0
+    blind cluster #1: n=62 area~0.62m2 bbox=(3318,1095)-(3516,1265) center=(3417,1180)
+zone بار کافی‌شاپ [characterise/250px]: cone=100.0% meets=100.0% worst=437.7px samples=400 area=3.8m2 blind=0 weak=0
+zone صندوق بار (POS) [validate/500px]: cone=100.0% meets=100.0% worst=1118.7px samples=88 area=0.9m2 blind=0 weak=0
+zone سالن ۲ [perceive/125px]: cone=94.6% meets=94.6% worst=199.5px samples=3850 area=38.6m2 blind=208 weak=0
+    blind cluster #1: n=188 area~1.88m2 bbox=(3375,1569)-(3800,1725) center=(3587,1647)
+    blind cluster #2: n=9 area~0.09m2 bbox=(3502,1810)-(3531,1881) center=(3516,1845)
+    blind cluster #3: n=8 area~0.08m2 bbox=(3857,1654)-(3913,1725) center=(3885,1689)
+    blind cluster #4: n=3 area~0.03m2 bbox=(4452,1073)-(4452,1101) center=(4452,1087)
+zone سالن وسط [perceive/125px]: cone=99.8% meets=99.8% worst=153.2px samples=6663 area=66.7m2 blind=14 weak=0
+    blind cluster #1: n=10 area~0.10m2 bbox=(2234,1537)-(2276,1579) center=(2255,1558)
+    blind cluster #2: n=4 area~0.04m2 bbox=(2404,2146)-(2432,2160) center=(2418,2153)
+TOTAL: cone=98.27% meets=98.27% samples=16417
+per-camera (covered samples / best-contribution):
+  H-01  (1846,406) ang=45 fov=93.3 range=14.5 hres=3840 rack=rack1: cover=1320 best=1320
+  H-02  (2482,424) ang=52 fov=108.8 range=11 hres=3840 rack=rack1: cover=4134 best=2305
+  H-03  (3172,1316) ang=224 fov=95.7 range=9.3 hres=2560 rack=rack1: cover=3714 best=1466
+  H-04  (3296,420) ang=56 fov=108.8 range=11 hres=3840 rack=rack1: cover=493 best=43
+  H-05  (2482,1372) ang=45 fov=95.7 range=9.3 hres=2560 rack=rack1: cover=5225 best=2009
+  H-06  (2900,2600) ang=300 fov=95.7 range=9.3 hres=2560 rack=rack1: cover=4822 best=1473
+  H-07  (3422,420) ang=115 fov=93.3 range=14.5 hres=3840 rack=rack1: cover=481 best=449
+  D-01  (3618,1316) ang=12 fov=100 range=12.9 hres=3840 rack=rack2: cover=2412 best=886
+  D-02  (4188,1048) ang=62 fov=100 range=12.9 hres=3840 rack=rack2: cover=1323 best=452
+  D-03  (4430,1540) ang=222 fov=100 range=12.9 hres=3840 rack=rack2: cover=2655 best=840
+  D-04  (3985,1590) ang=240 fov=80 range=12.8 hres=2688 rack=rack2: cover=2183 best=682
+  D-05  (3150,1800) ang=120 fov=100 range=12.9 hres=3840 rack=rack2: cover=2805 best=1660
+  D-06  (3300,2450) ang=200 fov=100 range=12.9 hres=3840 rack=rack2: cover=4084 best=1507
+  D-07  (4430,1265) ang=215 fov=100 range=12.9 hres=3840 rack=rack2: cover=1360 best=340
+  D-08  (3500,1620) ang=70 fov=100 range=12.9 hres=3840 rack=rack2: cover=701 best=701
